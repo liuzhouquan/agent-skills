@@ -30,6 +30,16 @@ For explanations about implementation, cite the most precise available source ev
 
 Trace only the paths needed for the learning goal. Search narrowly, follow callers and callees, and inspect tests or configuration where they establish behavior. Separate direct source facts, observed behavior, and inference. Say when evidence is incomplete; never invent a symbol, call edge, or runtime result. For high-level architecture, a compact knowledge map and code map should show how the selected mechanism fits into the surrounding system.
 
+## Optional Archify collaboration
+
+When the installed `archify` skill can make the selected mechanism easier to understand, the agent may read its current `SKILL.md` and use it within the authorized local study task. This is optional skill composition through the agent, not a direct skill-to-skill API or a mandatory dependency. Do not assume a fixed installation path, silently install missing packages, or broaden execution permissions. If unavailable or disproportionate to the question, continue with concise prose or Mermaid.
+
+- Use architecture diagrams for component/service boundaries, sequence diagrams for callers, returns and async handoffs, dataflow diagrams for transformations, and lifecycle diagrams for state changes such as interruption/cancellation. Choose the smallest scope that answers the current learning question; do not make an artifact for every answer or scan an entire repository by default.
+- Trace source before drawing. Attach precise files/symbols and source revision to code-backed nodes/edges, label hypotheses and proposed target designs separately, and explain each important arrow's payload, caller, return and condition. A visually valid diagram is not proof of a valid implementation or measured behavior.
+- Use Archify Code Analysis when the user requests repository structure/coupling/hotspot investigation; treat its findings as navigation leads and verify them against source. Check the installed language adapter prerequisites/coverage and distinguish static relationships from runtime paths. A request to explain one function does not authorize an unrelated architecture-health audit or refactoring.
+- When actually using Archify, follow its current authoring, delivery and verification instructions. Do not infer artifact/browser checks passed from file creation. Do not start a separate architecture analysis just because a diagram was requested. Explain limitations when required checks or adapters cannot run.
+- Put artifacts in a named subdirectory of the selected learning workspace (for example `visuals/<topic>-<revision>/`), passing that output destination to Archify. Link them from the relevant draft/note/code map and preserve the underlying source identity; avoid publishing private evidence. Return to the current learning question and progress after delivery; visualization alone does not demonstrate learner mastery.
+
 ## Mastery levels
 
 Track a level per learning objective; do not award a level from exposure or reading alone.
