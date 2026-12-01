@@ -10,7 +10,7 @@ Resolve in this order: explicit user path; current studyspace/nearest parent wit
 
 ## Required local entry and state
 
-Create `AGENTS.md` in each studyspace with these instructions: use Study Studio when available, read `state.md`, `goal.md`, `plan.md`, `assets.json`, relevant `draft.md` topics, and `note/README.md`, follow relevant notes/session references, verify current source identity, save learning state, and keep personal records local. Include the same recovery steps so another agent can proceed even without the skill installed.
+Create `AGENTS.md` in each studyspace with these instructions: use Study Studio when available, read `state.md`, `goal.md`, `plan.md`, `assets.json`, relevant `draft.md` topics, and `note/README.md`, follow relevant notes/session references, check the draft trigger index on resume and before unit transitions, verify current source identity, save learning state, and keep personal records local. Include the same recovery steps so another agent can proceed even without the skill installed.
 
 `state.md` contains:
 
@@ -20,6 +20,7 @@ Create `AGENTS.md` in each studyspace with these instructions: use Study Studio 
 - established conclusions with note/evidence links;
 - unresolved questions and missing inputs;
 - a concrete next action;
+- next trigger-check pointer and last actual check (unit/event, date and matching item dispositions);
 - last session record link;
 - optional verification checkpoint: round status/scope, original learning position, evaluated questions, pending question, draft evidence link and gaps; resume questioning only on request;
 - active work claims: agent/session ID, task scope, files owned, start/update time, and status.

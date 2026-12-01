@@ -103,7 +103,7 @@ Use absolute canonical paths for external resources and studyspace-relative path
 
 ## draft.md
 
-Maintain one topic-based draft with an index and stable anchors. Each topic separates QA (questions, preliminary answers, evidence, unresolved follow-ups) from suggestions and possible changes. Use [draft-workflow.md](draft-workflow.md) for the compact topic/item template, maturity, four impact categories, and explicit triggers for consolidation or action. Preserve existing content and stable topic IDs when migrating from an older `qa.md`; update active links rather than keeping duplicate full copies.
+Maintain one topic-based draft with a topic index, a compact trigger index and stable anchors. Each topic separates QA (questions, preliminary answers, evidence, unresolved follow-ups) from suggestions and possible changes. Use [draft-workflow.md](draft-workflow.md) for the compact topic/item template, maturity, four impact categories, and explicit triggers for consolidation or action. Preserve existing content and stable topic IDs when migrating from an older `qa.md`; update active links rather than keeping duplicate full copies.
 
 ## note/README.md
 

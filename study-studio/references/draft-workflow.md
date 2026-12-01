@@ -12,6 +12,26 @@ Use topic-level defaults for simple QA; add item-level fields when an idea could
 - **Plan impact:** one of the four routes below, `none`, or `undecided`; give a brief reason and affected goal/unit.
 - **Triggers:** separately state when to propose a formal note, when to revisit a plan change, and what must be settled before applying it. Include concrete destination files/sections and dependencies when known. An immature idea may simply wait for more examples or a learner decision.
 
+## Trigger index and stage checks
+
+Conditional items must be discoverable without reading the entire draft. Keep a compact **Trigger index** immediately after the topic index in `draft.md`. Each row has a stable trigger ID, a link to its source topic/item, an observable condition (unit/event/prerequisite, including AND/OR where needed), the action due, handling status, and a revisit condition if deferred. The topic remains the detailed rationale; the index is authoritative for trigger handling. Do not duplicate independent status copies in other files.
+
+Example: `TR1 | T1/I1 | entering or resuming the named unit | discuss adopting a proposed design baseline | pending | —`. Distinguish **review due** from **apply authorized**: reaching the unit prompts discussion, not silent acceptance or execution of a tentative proposal.
+
+Perform a trigger check:
+
+1. When creating/resuming a study session, after locating the current unit and progress.
+2. Before entering, switching, completing or skipping a learning unit; also when returning from verification.
+3. When a relevant dependency, learner decision or evidence condition changes.
+
+Read the short index on each check and load only matching topic sections. Check pending items whose conditions have been met, including overdue items from passed/skipped units. Use goal/state evidence for conditions such as mastery; unknown prerequisites are not satisfied. If the current unit is unresolved, clarify it or keep the trigger unevaluated.
+
+Give each matching item an explicit outcome: handled/applied, discussed and awaiting a decision, deferred with a new observable revisit condition, rejected, or still blocked by a named prerequisite. Record the outcome and date in the index/topic; never mark it applied just because it was noticed. Do not repeatedly prompt for an unchanged pending decision every turn. On future resume or stage transition retain it visibly as awaiting decision and revisit only when its follow-up condition is due. Explicit learner requests may revisit it earlier.
+
+Link future unit-specific checks from that unit's `plan.md` entry and add a **Next trigger check** link in `state.md` to the index and nearest relevant unit/event. Put the check instruction in local `AGENTS.md` so another agent has the same entry procedure. These are pointers, not duplicate trigger ledgers. Update pointers when reordering/renaming units and check whether a changed route makes items overdue. Preserve the index when archiving draft topics.
+
+At a checkpoint record the actual last check (unit/event, date, matching IDs and disposition) in state. This is an agent-executed workflow, not a background scheduler or guaranteed runtime interception; do not claim a check ran until the agent has actually read and evaluated the index. No script is required for a small index. If hard enforcement is requested later, use host hooks or a deterministic checker rather than promising that instructions alone can guarantee execution.
+
 ## Four routes for changes
 
 | Route | When it fits | Handling |
@@ -58,4 +78,4 @@ After an authorized change, record what changed, why, and links to the destinati
 <What scope/evidence would make a reusable topic note worthwhile; pending agreement or link to agreed note.>
 ```
 
-Read the topic index and relevant sections on resume. Consolidate related entries in place. If the file becomes unwieldy, propose an indexed archive of settled topics; do not revert to one file per question. Shared draft writes require the same coordination as state and plan updates.
+Read the topic index, trigger index and relevant sections on resume. Consolidate related entries in place. If the file becomes unwieldy, propose an indexed archive of settled topics; do not revert to one file per question. Shared draft writes require the same coordination as state and plan updates.
