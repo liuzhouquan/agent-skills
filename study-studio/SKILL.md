@@ -48,6 +48,12 @@ Record resource identity in `assets.json`: canonical path, type, and a content-b
 
 Answer directly, then explain the smallest useful evidence chain. Distinguish source facts, runtime observations, and inference. Run a focused experiment when needed and feasible; use an isolated scratch area for exercises and avoid treating unrun code as a verified result. A useful loop is `predict -> inspect -> observe -> explain -> apply -> verify`, adapted to the learner's question.
 
+## Keep provisional knowledge and decisions consistent
+
+When learning involves competing explanations, incomplete evidence, hypothetical designs, or conclusions that change across sessions, consider a small evidence-and-decision baseline. Remind the learner why it would help; use an existing note/table when sufficient rather than creating one for every question. Follow [references/knowledge-baseline.md](references/knowledge-baseline.md) when adopting or maintaining it.
+
+Separate source-supported facts, observed results, adopted design choices, and open hypotheses. Adopting a design does not verify its implementation or effects. Give important entries stable IDs, scope, evidence/version, status and a next check. Before explaining the same topic again or handing off, read the relevant baseline; surface conflicts and preserve meaningful changes with reasons and affected links. Creating a record is not permission to adopt an unresolved proposal. Keep the baseline in the private studyspace and link it from state and local entry instructions when active.
+
 ## Optional Archify collaboration
 
 When the installed `archify` skill can make the selected mechanism easier to understand, the agent may read its current `SKILL.md` and use it within the authorized local study task. This is optional skill composition through the agent, not a direct skill-to-skill API or a mandatory dependency. Do not assume a fixed installation path, silently install missing packages, or broaden execution permissions. If unavailable or disproportionate to the question, continue with concise prose or Mermaid.

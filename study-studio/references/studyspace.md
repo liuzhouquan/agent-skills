@@ -146,6 +146,8 @@ Omit empty optional sections. Record meaningful corrections with their reason; a
 
 ## Recovery and coordination
 
+When a topic has changing assumptions or competing designs, consider the optional [knowledge baseline](knowledge-baseline.md). Reuse a note section or create a small studyspace-local `design.md` as needed; this is not a required initialization file. Link active records from state and local entry instructions, keeping facts, observations, design choices and hypotheses distinct.
+
 Use [resume-and-collaboration.md](resume-and-collaboration.md) for state, session records, private registry, and shared-write conventions. `goal.md` owns target hierarchy and mastery; `plan.md` owns sequence and study materials; `state.md` owns the current position. Avoid maintaining competing current-position sections.
 
 ## Verification rounds
