@@ -2,6 +2,12 @@
 
 `draft.md` is a working notebook, not an implementation queue. Capture ideas without requiring the learner to decide immediately. Group by stable topic IDs; within a topic use QA and suggestions/change sections. Keep the user's original intention separate from the assistant's evaluation. Routine logistics do not need entries.
 
+## Decide whether to record
+
+General, readily referenceable knowledge refreshers stay in the conversation by default, even when related to the current project. For example, explaining what a generator or authentication is does not by itself warrant a draft entry or note. Do not create a placeholder entry or recurring review trigger just to record that the explanation happened.
+
+Record an explicit save request or the durable project-specific result: a source trace/correction, adopted or unresolved design choice, follow-up action/condition, or actual scoped assessment evidence. In a mixed exchange, retain that result and its source locator, not the full generic lesson. An assessment may retain a specific learner gap without archiving the surrounding reference tutorial. Apply this capture filter before choosing a draft topic or formal-note destination; preserve the existing authorization rules for consolidation and plan changes.
+
 ## Mark items at capture time
 
 Use topic-level defaults for simple QA; add item-level fields when an idea could change the study. Unknown fields stay `undecided`; do not invent urgency or require a lengthy form for every question.
