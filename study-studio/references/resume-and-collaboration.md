@@ -20,6 +20,7 @@ Create `AGENTS.md` in each studyspace with these instructions: use Study Studio 
 - established conclusions with note/evidence links;
 - unresolved questions and missing inputs;
 - a pointer to an active evidence/decision baseline, if used; read relevant entries before continuing a dependent question;
+- an optional pointer to the plan's knowledge relation map and the return point for an active detour; consult these on resume or branch switches without duplicating progress;
 - a concrete next action;
 - next trigger-check pointer and last actual check (unit/event, date and matching item dispositions);
 - last session record link;

@@ -57,6 +57,16 @@ The learner entry page links original resources, searchable derivatives, goals, 
 
 `plan.md` contains an ordered, adjustable route. Each unit has a stable ID, linked goal IDs, status, a mechanism-level question, exact reading links and ranges (PDF pages, Markdown headings, source symbols), an activity, estimated duration, and completion evidence. Keep at most one unit in progress; do not mark a unit started or mastered simply because the assistant prepared materials. Teach or guide reading before requiring a learner explanation. Link completed units to evidence rather than duplicating goal mastery records. State tracks the current position; the plan supplies the next unit's details.
 
+### Knowledge relation map
+
+When prerequisites cross unit boundaries or useful side questions interrupt the route, a small map can help both the learner and a recovering agent. Prefer an inline Mermaid graph plus a short link table in `plan.md`; a Markdown relation table is sufficient when diagrams are inconvenient. No specialized mind-map format, graph database or script is required.
+
+- Give nodes stable concept/unit IDs and link them to bounded learning material. Explain edge meanings: for example, solid for required prerequisites, dashed for optional associations. Include only relations that help the current learning goal.
+- Distinguish the knowledge relationships from the chosen execution order. Annotate the current entry using state, and record where a side exploration returns; an association is not automatically a new required unit.
+- Keep the active map discoverable from state/local entry instructions. On resume or a branch switch, consult it together with the selected route and actual learning evidence. Synchronize affected nodes/links when the plan changes; do not maintain an independent progress ledger in the graph.
+- This is a learning map, not a runtime call graph. Validate code-backed technical claims against sources separately. Drawing a node does not establish mastery, implementation or runtime behavior.
+- Keep it small and adjust from learner feedback. If it stops helping, simplify it. Do not create a map for every question or expand the learning scope merely to connect every topic.
+
 ## assets.json
 
 A small registry, not a copied corpus. Example shape (replace illustrative values with actual observations):

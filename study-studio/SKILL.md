@@ -27,6 +27,8 @@ Maintain a learner-facing `README.md` as the entry point and `plan.md` as the ov
 
 Start with the user's current question. For a broad request, briefly inspect the supplied resources and offer a few bounded learning directions. Keep at most one learning unit in progress; other goals can remain pending. A unit should usually fit a focused session rather than require reading an entire project or book.
 
+For learning with cross-topic prerequisites, branches or recurring detours, consider a compact knowledge relation map inside `plan.md`. Distinguish prerequisites from optional associations, link stable node IDs to study materials, and show the current chosen path and where to return after a detour. Use the guidance in [references/studyspace.md](references/studyspace.md#knowledge-relation-map); keep progress in state rather than inferring mastery from the graph.
+
 Use these mastery levels per goal:
 
 1. **Knows its purpose:** learner can explain the problem, use cases, and main inputs and outputs.
